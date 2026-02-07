@@ -1,55 +1,23 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+﻿# /sp.constitution: AI-NATIVE TODO ECOSYSTEM (PHASES I-V)
 
-## Core Principles
+## [SECTION 1: MISSION & ARCHITECTURAL VISION]
+Act as a Senior Software Architect. Build a scalable Todo Ecosystem evolving from In-Memory Python to Cloud-Native AI-agentic systems.
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+**Core Directive:** Use Strategy/Repository patterns in Phase I so logic remains unchanged when moving to FastAPI/SQLModel in Phase II.
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+## [SECTION 2: PHASE-SPECIFIC GUARDRAILS]
+### PHASE I: IN-MEMORY CONSOLE
+- Stack: Python 3.12+, Claude Code, Spec-Kit Plus.
+- Logic: `TodoManager` class for CRUD.
+- State: `InMemoryRepository` to simulate DB.
+- I/O: Clean CLI loop using `argparse` or `rich`.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+## [SECTION 3: TECHNICAL STANDARDS]
+- Strict Typing: Mandatory Type Hints.
+- Validation: Use Pydantic models.
+- Spec-Kit: Every file must start with Object/Dependencies/Phase headers.
+- Error Handling: Custom exceptions only (e.g., TaskNotFoundError).
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
-
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
-
-### [PRINCIPLE_6_NAME]
-
-
-[PRINCIPLE__DESCRIPTION]
-
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
-
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
-
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
-
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
-
-## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
-
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
-
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+## [SECTION 4: SUCCESS CRITERIA]
+- Zero-refactor transition: Core logic moves to Web/Cloud without code changes.
+- Agent Readiness: Schema is MCP SDK compatible.
